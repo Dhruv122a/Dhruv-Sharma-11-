@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fossil Gen 6 Smartwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="dark">
+
+    <header class="header">
+        <nav class="container navbar">
+            <a href="index.html" class="logo">
+                <img src="Logo.png" alt="Fossil Gen 6 Logo">
+            </a>
+
+            <div class="nav-menu">
+                <div class="nav-links">
+                    <a href="#features">Features</a>
+                    <a href="#gallery">Styles</a>
+                    <a href="#reviews">Reviews</a>
+                    <a href="Product.html">Buy Now</a>
+                </div>
+            </div>
+
+            <div class="nav-right-section">
+                <div class="currency-selector-wrapper">
+                    <select id="currency-selector" aria-label="Currency Selector">
+                        <option value="USD">USD ($)</option>
+                        <option value="EUR">EUR (€)</option>
+                        <option value="INR">INR (₹)</option>
+                    </select>
+                </div>
+                <button id="theme-toggle" aria-label="Toggle light and dark mode">🌙</button>
+            </div>
+
+            <button class="hamburger" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-video-background">
+                <iframe
+                    src="https://www.youtube.com/embed/9bhzkuVwCws?controls=0&showinfo=0&rel=0&autoplay=1&loop=1&mute=1&playlist=9bhzkuVwCws"
+                    frameborder="0" allow="autoplay; encrypted-media" allowfullscreen>
+                </iframe>
+            </div>
+
+            
+            <div class="hero-content">
+                <p class="subtitle">Lifestyle & Fashion</p>
+                <h1>Fossil Gen 6 Smartwatch</h1>
+                <p>Featuring a Snapdragon 4100+ processor, a vibrant AMOLED display, and advanced health tracking. It's
+                    designed to keep up with your life and style.</p>
+                <div class="price" data-price-usd="299">$299.00</div>
+                <a href="products.html" class="cta-button">Order Now</a>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h2 class="section-title">The Smarter Way to Live</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="icon">🚀</div>
+                        <h3>Blazing-Fast Performance</h3>
+                        <p>Powered by the Snapdragon Wear 4100+ Platform for a faster, smoother experience.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">❤️</div>
+                        <h3>Advanced Health Tracking</h3>
+                        <p>Monitor your heart rate, track blood oxygen (SpO2), and get insights into your sleep
+                            patterns.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">🔋</div>
+                        <h3>24Hr+ Multi-Day Battery</h3>
+                        <p>Go longer on a single charge with smart battery modes. Reach 80% charge in just over 30
+                            minutes.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">💬</div>
+                        <h3>Stay Connected</h3>
+                        <p>Make and receive calls directly from your wrist. Get smartphone notifications on the go.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="gallery" class="gallery">
+            <div class="container gallery-content">
+                <div class="color-options">
+                    <h2>Designed For Your Style</h2>
+                    <p>Crafted from premium stainless steel and available in multiple finishes to perfectly match your
+                        look.</p><br>
+                    <div class="color-selector">
+                        <div class="color-item active" data-color="Smoke Stainless" data-img="first-card">
+                            <div class="color-swatch" style="background-color: #424242;"></div><span>Smoke
+                                Stainless</span>
+                        </div>
+                        <div class="color-item" data-color="Brown Leather" data-img="second-card">
+                            <div class="color-swatch" style="background-color: #8d6e63;"></div><span>Brown
+                                Leather</span>
+                        </div>
+                        <div class="color-item" data-color="Rose Gold" data-img="third-card">
+                            <div class="color-swatch" style="background-color: #f3c9c4;"></div><span>Rose Gold</span>
+                        </div>
+                    </div>
+                    
+        </section>
+        <section id="reviews" class="testimonials">
+            <div class="container">
+                <h2 class="section-title">What Our Users Say</h2>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="quote">Finally, a smartwatch that looks as good as it performs. I get compliments on
+                            it all the time, and the performance is incredibly snappy. Best wearable I've ever owned.
+                        </p>
+                        <p class="author">- Alex R., Designer</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="quote">The battery life is a game-changer. I can go through my entire busy day with
+                            workouts and calls, and it still has juice left. The fast charging is a huge plus.</p>
+                        <p class="author">- Sarah J., Fitness Coach</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★☆</div>
+                        <p class="quote">The health tracking features are comprehensive. The SpO2 sensor is accurate and
+                            provides great insights. An excellent all-around smartwatch for health and productivity.</p>
+                        <p class="author">- Mike T., Tech Reviewer</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="buy" class="footer">
+        <div class="container">
+            <h2>Get Your Fossil Gen 6 Today</h2>
+            <p>Experience the perfect blend of fashion and technology.</p>
+            <div class="price" data-price-usd="299" style="font-size: 2rem; margin: 15px 0;">$299.00</div>
+            <a href="products.html" class="cta-button">Buy Now</a>
+            <p style="margin-top: 30px; font-size: 0.9rem;">&copy; 2025 Fossil Group, Inc. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+        <script>
+  window.watsonAssistantChatOptions = {
+    integrationID: "a467eb64-a983-4a40-a33b-fa6fd20b03fe", // The ID of this integration.
+    region: "au-syd", // The region your integration is hosted in.
+    serviceInstanceID: "47b02eb0-c40e-46bb-8ff8-cf11f53ca21d", // The ID of your service instance.
+    onLoad: async (instance) => { await instance.render(); }
+  };
+  setTimeout(function(){
+    const t=document.createElement('script');
+    t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+    document.head.appendChild(t);
+  });
+</script>
+</body>
+
+</html>

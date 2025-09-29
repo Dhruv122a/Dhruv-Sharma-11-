@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Collection - Fossil Gen 6</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+
+    <header class="header">
+        <nav class="container navbar">
+            <a href="index.html" class="logo">
+                <img src="Logo.png" alt="Fossil Gen 6 Logo">
+            </a>
+            
+            <div class="nav-menu">
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                </div>
+            </div>
+
+            <div class="nav-right-section">
+                <div class="currency-selector-wrapper">
+                    <select id="currency-selector" aria-label="Currency Selector">
+                        <option value="USD">USD ($)</option>
+                        <option value="EUR">EUR (€)</option>
+                        <option value="INR">INR (₹)</option>
+                    </select>
+                </div>
+                <button id="theme-toggle" aria-label="Toggle light and dark mode">🌙</button>
+            </div>
+
+            <button class="hamburger" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="products-section">
+            <div class="container">
+                <h1 class="section-title">Explore Our Collection</h1>
+                
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="first-card.jpg" alt="Smoke Stainless Steel Watch">
+                        <h3>Gen 6 Smoke Stainless Steel</h3>
+                        <p>A classic look with modern tech. Perfect for any occasion.</p>
+                        <div class="product-price price" data-price-usd="299">$299.00</div>
+                        <a href="#" class="cta-button">Add to Cart</a>
+                    </div>
+                    
+                    <div class="product-card">
+                        <img src="second-card.jpg" alt="Brown Leather Watch">
+                        <h3>Gen 6 Brown Leather</h3>
+                        <p>Sophisticated and timeless design with a comfortable leather strap.</p>
+                        <div class="product-price price" data-price-usd="279">$279.00</div>
+                        <a href="#" class="cta-button">Add to Cart</a>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="third-card.jpg" alt="Rose Gold-Tone Watch">
+                        <h3>Gen 6 Rose Gold-Tone</h3>
+                        <p>An elegant and fashionable statement piece with a mesh strap.</p>
+                        <div class="product-price price" data-price-usd="310">$310.00</div>
+                        <a href="#" class="cta-button">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Fossil Group, Inc. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script>
+  window.watsonAssistantChatOptions = {
+    integrationID: "a467eb64-a983-4a40-a33b-fa6fd20b03fe", // The ID of this integration.
+    region: "au-syd", // The region your integration is hosted in.
+    serviceInstanceID: "47b02eb0-c40e-46bb-8ff8-cf11f53ca21d", // The ID of your service instance.
+    onLoad: async (instance) => { await instance.render(); }
+  };
+  setTimeout(function(){
+    const t=document.createElement('script');
+    t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+    document.head.appendChild(t);
+  });
+</script>
+</body>
+</html>

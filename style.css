@@ -1,0 +1,223 @@
+/* --- Google Font --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+
+/* --- CSS Variables for Theming --- */
+:root {
+    --primary-color: #4fc3f7;
+    --text-color-light: #E0E0E0;
+    --text-color-dark: #121212;
+    --text-color-muted: #bdbdbd;
+    --bg-color: #121212;
+    --surface-color: #1e1e1e;
+    --card-color: #2a2a2a;
+    --border-color: #333;
+}
+
+[data-theme="light"] {
+    --primary-color: #039be5;
+    --text-color-light: #121212;
+    --text-color-dark: #121212;
+    --text-color-muted: #555;
+    --bg-color: #f5f5f5;
+    --surface-color: #ffffff;
+    --card-color: #ffffff;
+    --border-color: #e0e0e0;
+}
+
+/* --- Global Styles --- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color-light);
+    line-height: 1.6;
+    overflow-x: hidden;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+h1, h2 { font-weight: 600; color: var(--text-color-dark); }
+h3 { color: #fff; } /* Keep h3 white in cards for contrast */
+[data-theme="light"] h3 { color: var(--text-color-dark); }
+img { max-width: 100%; height: auto; }
+
+/* --- Header & Navigation --- */
+.header {
+    background-color: var(--surface-color);
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border-color);
+    position: sticky; top: 0; z-index: 1000;
+}
+.navbar { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 1.5rem; font-weight: 700; color: var(--text-color-dark); text-decoration: none; }
+
+/* ADD THIS NEW RULE to style.css */
+
+.logo img {
+    height: 35px; /* Adjust height as needed */
+    width: auto;
+    display: block; /* Removes extra space below the image */
+}
+
+.logo span { color: var(--text-color-muted); font-weight: 400; }
+.nav-right-section { display: flex; align-items: center; gap: 20px; }
+.nav-links a { color: var(--text-color-light); text-decoration: none; margin-left: 25px; font-weight: 500; transition: color 0.3s ease; }
+.nav-links a:hover { color: var(--primary-color); }
+#currency-selector {
+    background-color: var(--card-color);
+    color: var(--text-color-light);
+    border: 1px solid var(--border-color);
+    padding: 5px 10px; border-radius: 5px; font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem; cursor: pointer;
+}
+#currency-selector:focus { outline: 1px solid var(--primary-color); }
+#theme-toggle {
+    background: none; border: none; cursor: pointer;
+    font-size: 1.5rem; color: var(--text-color-light);
+    line-height: 0;
+}
+.hamburger { display: none; /* Hidden on desktop */ }
+
+/* --- Hero Section --- */
+.hero {
+    padding: 60px 0; display: flex; align-items: center; gap: 40px;
+    position: relative; overflow: hidden; min-height: 70vh; color: #FFF;
+}
+.hero-video-background {
+    position: absolute; top: 50%; left: 50%; width: 100vw; height: 100vh;
+    transform: translate(-50%, -50%); pointer-events: none; z-index: 0;
+    overflow: hidden; display: flex; justify-content: center; align-items: center;
+    filter: brightness(0.5);
+}
+.hero-video-background iframe {
+    min-width: 100%; min-height: 100%; width: 160%; height: 90%;
+    transform: scale(1.5);
+}
+.hero::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.4); z-index: 1;
+}
+.hero-image, .hero-content { flex: 1; text-align: center; position: relative; z-index: 2; }
+.hero-image img { max-width: 450px; animation: float 3s ease-in-out infinite; }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.hero-content { text-align: left; }
+.hero-content .subtitle { font-size: 1rem; color: #bdbdbd; text-transform: uppercase; letter-spacing: 1px; }
+.hero-content h1 { font-size: 3.5rem; margin: 10px 0; color: #fff; }
+.hero-content .price { font-size: 2.5rem; font-weight: 700; color: var(--primary-color); margin: 20px 0; }
+.hero-content p { margin-bottom: 30px; max-width: 500px; color: #E0E0E0; }
+.cta-button {
+    display: inline-block; background-color: var(--primary-color);
+    color: #fff; padding: 12px 30px; border-radius: 50px;
+    text-decoration: none; font-weight: 600; transition: all 0.3s ease;
+}
+.cta-button:hover { background-color: #29b6f6; transform: translateY(-2px); }
+[data-theme="light"] .cta-button { color: #fff; }
+
+/* --- All Other Sections --- */
+.features, .gallery, .testimonials, .products-section { padding: 80px 0; }
+.features, .testimonials { background-color: var(--surface-color); }
+.section-title { text-align: center; font-size: 2.5rem; margin-bottom: 50px; color: var(--text-color-dark); }
+.features-grid, .testimonial-grid, .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+.feature-card, .testimonial-card, .product-card {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    padding: 30px; border-radius: 10px; text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex; flex-direction: column;
+}
+.feature-card:hover, .testimonial-card:hover, .product-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); }
+.feature-card .icon { font-size: 2.5rem; margin-bottom: 15px; color: var(--primary-color); }
+.gallery-content { display: flex; gap: 40px; align-items: center; }
+.main-watch-display { flex: 1.5; text-align: center; }
+.main-watch-display img { max-width: 400px; transition: transform 0.5s ease; }
+.color-options { flex: 1; }
+.color-options h2 { font-size: 2rem; margin-bottom: 20px; }
+.color-selector { display: flex; flex-direction: column; gap: 15px; }
+.color-item {
+    display: flex; align-items: center; gap: 15px; padding: 15px;
+    background-color: var(--card-color); border-radius: 8px; cursor: pointer;
+    border: 2px solid transparent; transition: all 0.3s ease;
+}
+.color-item:hover, .color-item.active { border-color: var(--primary-color); background-color: #333; }
+[data-theme="light"] .color-item:hover, [data-theme="light"] .color-item.active { background-color: #eef; }
+.color-swatch { width: 40px; height: 40px; border-radius: 50%; border: 2px solid #fff; }
+.testimonial-card .quote { font-style: italic; color: var(--text-color-light); margin-bottom: 20px; flex-grow: 1; }
+.testimonial-card .quote::before { content: '“'; font-size: 2rem; color: var(--primary-color); margin-right: 5px; }
+.testimonial-card .author { font-weight: 600; color: var(--text-color-dark); margin-top: auto; }
+.testimonial-card .stars { color: #ffc107; margin-bottom: 10px; }
+.product-card { padding: 20px; }
+.product-card img { max-width: 80%; height: auto; margin: 0 auto 20px; }
+.product-card p { color: var(--text-color-muted); flex-grow: 1; margin-bottom: 20px; }
+.product-card .product-price { font-size: 1.5rem; font-weight: 600; color: var(--primary-color); margin-bottom: 20px; }
+.product-card .cta-button { width: 100%; }
+.footer { background-color: var(--surface-color); padding: 40px 0; text-align: center; border-top: 1px solid var(--border-color); }
+.footer p { color: var(--text-color-muted); }
+
+/* --- Responsive & Hamburger Menu Styles --- */
+@media (max-width: 850px) {
+    .nav-menu {
+        position: fixed; top: 0; right: 0; width: 300px; height: 100vh;
+        background-color: var(--surface-color);
+        transform: translateX(100%);
+        transition: transform 0.3s ease-in-out;
+        z-index: 1001;
+        box-shadow: -5px 0 15px rgba(0,0,0,0.2);
+    }
+    .nav-menu.active { transform: translateX(0); }
+    .nav-links {
+        display: flex; flex-direction: column; align-items: center;
+        justify-content: center; height: 100%;
+    }
+    .nav-links a { margin: 20px 0; font-size: 1.2rem; }
+    .hamburger {
+        display: flex; flex-direction: column; justify-content: space-around;
+        width: 30px; height: 25px; background: transparent; border: none;
+        cursor: pointer; z-index: 1002; position: relative;
+    }
+    .hamburger span {
+        width: 30px; height: 3px; background-color: var(--text-color-light);
+        border-radius: 5px; transition: all 0.3s linear;
+    }
+    .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(7px, 7px); }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(7px, -7px); }
+    .hero { flex-direction: column; text-align: center; }
+    .hero-content { text-align: center; }
+    .hero-content p { margin: 0 auto 30px; }
+    .gallery-content { flex-direction: column; }
+    .hero-video-background iframe { width: 100%; height: auto; transform: scale(1); }
+    .hero-content h1 { font-size: 2.8rem; }
+}
+
+/* ADD THESE NEW STYLES for the 3D Model Embed */
+
+.main-watch-display {
+    min-height: 450px; /* Give the container a minimum height */
+    display: flex;
+    flex-direction: column;
+}
+
+.sketchfab-embed-wrapper {
+    flex-grow: 1; /* Allow the wrapper to fill the container's height */
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.sketchfab-embed-wrapper iframe {
+    flex-grow: 1;
+    border: none;
+}
+
+/* Style the Sketchfab credits to match your theme */
+.sketchfab-embed-wrapper p {
+    color: var(--text-color-muted) !important;
+    text-align: right;
+    padding-right: 10px;
+}
+
+.sketchfab-embed-wrapper p a {
+    color: var(--primary-color) !important;
+}
